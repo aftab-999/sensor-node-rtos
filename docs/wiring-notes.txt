@@ -1,0 +1,19 @@
+This is a bench reference drawing, not built or tested. No in-vehicle use.
+The included program does not drive these boards or any connected wiring.
+Each NUCLEO-F103RB needs its own USB connection to its on-board debugger for
+power; its board regulator, reset and internal bypass capacitors are built in.
+Use the CN7.16 3.3 V output for the matching SN65HVD230 only. Do not join the
+3.3 V rails from different boards. Connect grounds between the boards.
+For a future firmware port, select non-remapped CAN on PA11 (receive) and
+PA12 (transmit); leave target USB disabled on those shared pins. The on-board
+ST-LINK USB connection for board power is separate from target USB.
+Use a 100 nF ceramic capacitor connected physically close across each line
+driver's supply and ground pins. Tie pin 8 low; leave pin 5 unconnected.
+Run CANH and CANL on one twisted pair. Put one 120 ohm resistor across the
+pair at each physical end of the cable, none in the middle. Use short taps.
+
+Pin references:
+ST UM1724 Rev 17, table 27 and power section:
+https://www.st.com/resource/en/user_manual/um1724-STM32-nucleo64-boards-mb1136-stmicroelectronics.pdf
+TI SN65HVD230 data sheet, section 7 pin table and bus application:
+https://www.ti.com/lit/ds/symlink/sn65hvd230.pdf

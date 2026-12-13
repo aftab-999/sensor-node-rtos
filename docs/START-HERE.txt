@@ -1,0 +1,5 @@
+09 / SENSOR NODE RTOS
+Start with sensor-node-rtos-guide.pdf. The task map (PDF/PNG) follows the host model.
+Open code/README.md to build, run the demo and test the project on Linux.
+The circuit (PDF/PNG) is an untested example of a CAN bench hookup, not a
+circuit used by this code. See wiring-notes.txt for hardware limits and sources.
